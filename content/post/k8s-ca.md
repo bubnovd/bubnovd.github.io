@@ -1,6 +1,6 @@
 ---
 title: "Аутентификация в Kubernetes в деталях. Часть 3: Ротация CA"
-date: "2024-04-25T04:02:52Z"
+date: "2026-12-15T04:02:52Z"
 author: bubnovd
 authorTwitter: bubnovdnet
 image: "/img/k8s-ca/logo.jpg"
